@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+	<meta name="keywords" content="proyectos, apoyo, herramientas, reforzar, comunicación">
+	<meta name="description" content="Web App para reforzar la comunicación entre los integrantes de un proyecto.">
+	<meta name="author" content="Proyecto">
+	<title>Panel de Administrador</title>
+	<link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+	<link rel="stylesheet" type="text/css" href="css/estilos.css">
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+  <style type="text/css">
+    .centrado{
+      position: absolute;
+      top: 15%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+  </style>
+</head>
+<body>
+	
+	<div class="container-fluid">
+		<section class="row">
+			<aside class="barra col-12 col-sm-auto">
+        <div class="logo">
+          <h2 class="text-center" style="color: #787878;"> PANEL </h2>
+        </div>
+        <nav class="menu d-flex d-sm-block justify-content-center flex-wrap">
+          <a href="principal-director.html"><i class="icon-home"></i><span>Tablero</span></a>
+          <a href="add-line.html"><i class="icon-plus"></i><span>Agregar línea</span></a>
+          <a href="add-project.html"><i class="icon-plus"></i><span>Agregar proyecto</span></a>
+          <a href="add-team.html"><i class="icon-user"></i><span>Asignar integrantes</span></a>
+          <a href="reports.html"><i class="icon-folder-open"></i><span>Reportes</span></a>
+          <a href="controlador/logout.php"><i class="icon-exit"></i><span>Salir</span></a>
+        </nav>
+      </aside>
+
+			<main class="col main">
+				<div class="row">
+					<div class="container-fluid bg-dark">
+		            <h1 class="text-center text-light"><p></p> Panel de Administrador <p></p></h1>
+                    </div>
+</div>
+			<div class="row row-cols-1 row-cols-md-2 g-4 pt-4 pb-4">
+  <div class="col">
+    <div class="card">
+      <img src="img/g1.png" class="card-img-top" alt="Cards">
+      <h3 class="centrado text-light"><b>LÍNEAS</b></h3>
+      <div class="card-body">
+        <h5 class="card-title"> </h5>
+        <p class="card-text"> - Diseñar una pagina web.</p>
+        <p class="card-text"> - Registrar todos los proyectos.</p>
+        <center><a href="add-line.html" class="btn btn-success">Agregar Nueva Línea</a></center>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card">
+      <img src="img/g1.png" class="card-img-top" alt="...">
+      <h3 class="centrado text-light"><b>PROYECTOS</b></h3>
+      <div class="card-body">
+        <h5 class="card-title"> </h5>
+        <p class="card-text"> Cardoza Martinez, Rodrigo.</p>
+        <p class="card-text"> Hernandez Ramirez, Ricardo Brayan. </p>
+        <center><a href="add-project.html" class="btn btn-success">Agregar Nuevo Proyecto</a></center>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card">
+      <img src="img/g1.png" class="card-img-top" alt="...">
+      <h3 class="centrado text-white"><b>EQUIPOS</b></h3>
+      <div class="card-body">
+        <h5 class="card-title"> </h5>
+        <p class="card-text"> Realizar diseño de la pagina.</p>
+        <p class="card-text"> Desarrollo del codigo.</p>
+        <center><a href="add-team.html" class="btn btn-success">Agregar Nuevo Integrante</a></center>
+      </div>
+    </div>
+  </div>
+
+ <div class="col">
+    <div class="card">
+      <img src="img/g1.png" class="card-img-top" alt="...">
+      <h3 class="centrado text-white"><b>REPORTES</b></h3>
+      <div class="card-body">
+        <h5 class="card-title"> </h5>
+        
+        <p class="card-text"> Realizar diseño de la pagina.</p>
+        <p class="card-text"> Desarrollo del codigo.</p>
+        <center><a href="reports.html" class="btn btn-success">Crear Reporte</a></center>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+</section>
+</div>
+
+<script type="text/javascript" src="js/bootstrap.min.js"></script>
+<script type="text/javascript" src="js/jquery-3.6.0.min.js"></script>
+
+ <div class="container-fluid bg-dark text-white text-center p-3">
+      <p class="small">&copy; Todos los derechos reservados   |  Integración de proyectos internos institucionales   |   2021  </p>
+
+    </div>
+
+
+
+</body>
+</html>

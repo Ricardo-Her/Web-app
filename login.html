@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+  <meta name="keywords" content="proyectos, apoyo, herramientas, reforzar, comunicación">
+  <meta name="description" content="Web App para reforzar la comunicación entre los integrantes de un proyecto.">
+  <meta name="author" content="Proyecto">
+  <title>Inicio de Sesión</title>
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+  <link rel="stylesheet" type="text/css" href="css/estilos.css">
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+
+<header class="container-fluid bg-primary d-flex justify-content-center fw-bold">
+  <p class="text-white mb_0 p-3 fs-4" > INTEGRACIÓN DE PROYECTOS INTERNOS TUVCH 2021 </p>
+</header>
+
+<!-- Barra de navegacion   -->
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html"> <span class="text-secondary fs- fw-bold"> WEB APP </span> </a>
+    <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Inicio</a>
+        </li>
+      </ul>  
+    </div>
+  </div>
+</nav>
+
+<!-- Formulario --->
+
+<div class="modal-dialog text-center">
+  <div class="col-sm-12 main-selection">
+    <div class="modal-content">
+      <div class="col 12 avatar-img">
+        <img src="img/avatar.png" class="pb-3 pt-2">
+      </div>
+      <form class="row" id="login-user">
+        <div class="col-10 offset-1 form-group pb-3" id="user-group">
+          <input type="text" class="form-control" id="correo" name="correo" placeholder="Correo Electrónico" required>
+        </div>
+        <div class="col-10 offset-1 form-group pb-3" id="contraseña-group">
+          <input type="password" class="form-control" id="password" name="password" placeholder="Contraseña" required>
+        </div>
+        <div class="col-10 offset-1 d-grid gap-2">
+          <button type="submit" class="btn btn-primary"><i class="fas fa-sign-in-alt" ></i>  Iniciar Sesión </button> 
+        </div>
+        <div class="col-12 forgot pt-3 pb-3">
+          <a href="#"> Recordar Contraseña </a>
+        </div>      
+      </form>
+    </div>       
+  </div>
+</div>
+
+
+<!-- pie de pagina --->
+<div class="container-fluid bg-dark text-white text-center p-3">
+  <p class="small">&copy; Todos los derechos reservados   |  Integración de proyectos internos institucionales   |   2021  </p>
+</div>
+
+<script type="text/javascript" src="js/bootstrap.min.js"></script>
+<script type="text/javascript" src="js/jquery-3.6.0.min.js"></script>
+<script type="text/javascript" src="js/ajax.js"></script>
+
+</body>
+</html>

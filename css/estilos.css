@@ -1,0 +1,98 @@
+
+body{
+	background-color: #f2f2f2;
+	font-size: 16px;
+	font-family: 'Open Sans' Sans-serif;
+	
+
+}
+
+
+/* Barra lateral */
+.barra{
+	background-color: #000;
+	color: #000;
+	min-width: 300px;
+	min-height: 100vh;
+	padding: 0;
+}
+
+
+.barra a{
+	color: #fff;
+
+}
+
+.barra a:hover{
+	color: #000;
+
+}
+
+
+
+
+.back{
+	background-color: #fff;
+}
+
+
+/* logo */
+.barra .logo{
+	background-color: #353639;
+	margin-bottom: 2px;
+}
+
+
+.barra .logo h2{
+	font-size: 30px;
+	font-family: 'Roboto' Sans-serif;
+	padding: 20px;
+	text-align: center;
+	font-weight: bold;
+	margin: 0;
+}
+/* menu */
+.barra .menu a{
+	display: block;
+	padding: 20px;
+	font-family: 'Roboto' Sans-serif;
+	font-weight: 500;
+	border-bottom: 1px solid rgba(255,255,255,.1);
+	text-decoration: none;
+}
+.barra .menu a:hover{
+	background-color: #D9D9D9;
+	text-decoration: none;
+}
+.barra .menu a i{
+	margin-right: 20px;
+	font-weight: normal;
+}
+/* tamaños */
+@media screen and (max-width: 720px){
+	.barra{
+		min-width: auto;
+	}
+	.barra .logo{
+		display: none;
+	}
+	.barra .menu a span{
+		display: none;
+	}
+	.barra .menu a i{
+		margin: 0;
+		font-size: 25px;
+	}
+}
+@media screen and (max-width: 575px){
+	.barra{
+		min-height: auto;
+	}
+	.barra .menu a{
+		display: inline-block;
+		border-bottom: none;
+	}
+	.barra .menu a i{
+		font-size: 30px;
+	}
+}

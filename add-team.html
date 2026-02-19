@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+	<meta name="keywords" content="proyectos, apoyo, herramientas, reforzar, comunicación">
+	<meta name="description" content="Web App para reforzar la comunicación entre los integrantes de un proyecto.">
+	<meta name="author" content="Proyecto">
+	<title>Integrantes de Proyectos</title>
+	<link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+	<link rel="stylesheet" type="text/css" href="css/estilos.css">
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+	
+	<div class="container-fluid">
+		<section class="row">
+			<aside class="barra col-12 col-sm-auto">
+				<div class="logo">
+					<h2 class="text-center" style="color: #787878;"> PANEL </h2>
+				</div>
+				<nav class="menu d-flex d-sm-block justify-content-center flex-wrap">
+					<a href="principal-director.html"><i class="icon-home"></i><span>Tablero</span></a>
+          <a href="add-line.html"><i class="icon-plus"></i><span>Agregar línea</span></a>
+					<a href="add-project.html"><i class="icon-plus"></i><span>Agregar proyecto</span></a>
+					<a href="add-team.html"><i class="icon-user"></i><span>Asignar integrantes</span></a>
+					<a href="reports.html"><i class="icon-folder-open"></i><span>Reportes</span></a>
+					<a href="logout.php"><i class="icon-exit"></i><span>Salir</span></a>
+				</nav>
+			</aside>
+
+			<main class="col main">
+				<div class="row">
+					<div class="container-fluid bg-dark">
+		            <h1 class="text-center text-light"><p></p> Registro de Integrantes<p></p></h1>
+                    </div>
+					<div class="col-sm-12">
+						<nav class="navbar navbar-expand-lg ">
+              <div class="container-fluid">
+
+
+    
+					 <div class="modal-dialog text-center">
+    <div class="col-sm-12 main-selection">
+      <div class="modal-content">
+        <div class="col 12 avatar-img">
+
+          <img src="img/avatar.png">
+    <p>
+            
+          </p>
+
+      </div>
+      <form class="row">
+        <div class="col-10 offset-1 form-group" id="user-group">
+          <input type="text" class="form-control "placeholder="Correo Electronico">
+        </div>
+        <p>
+          
+        </p>
+
+        <div class="col-10 offset-1 form-group mt-2 mb-2" id="contraseña-group">
+          <input type="password" class="form-control "placeholder="Contraseña">
+        </div>
+         <p>
+          
+       </p>
+
+         <div class="col-10 offset-1 form-group" id="user-group">
+          <input type="text" class="form-control "placeholder="Nombre">
+        </div>
+         <p>
+          
+        </p>
+
+        <div class="col-10 offset-1 form-group" id="user-group">
+          <input type="text" class="form-control "placeholder="Apellido ">
+        </div>
+         <p>
+          
+        </p>
+
+        <div class="col-10 offset-1 form-group" id="user-group">
+          <input type="text" class="form-control "placeholder="Domicilio">
+        </div>
+         <p>
+          
+        </p>
+
+        <div class="col-10 offset-1 form-group" id="user-group">
+          <input type="text" class="form-control "placeholder="Telefono">
+        </div>
+         <p>
+
+          <div class="btn-group" role="group" aria-label="Button group with nested dropdown">
+           <div class="btn-group col-10 offset-1 form-group" id="user-group" role="group">
+              <button id="btnGroupDrop1" type="button" class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">Selecciona tu proyecto </button>
+               <ul class="dropdown-menu" aria-labelledby="btnGroupDrop1">
+           <li><a class="dropdown-item" href="#">Análisis de la realidad en tiempos del COVID-19</a></li>
+         <li><a class="dropdown-item" href="#">Derecho a la ciudad en tiempos de COVID-19</a></li>
+         <li><a class="dropdown-item" href="#">Diagnóstico salud-trabajo frente al COVID-19</a></li>
+         <li><a class="dropdown-item" href="#">Coadyuvancia al diagnóstico de la Diocésis del VCh</a></li>
+         <li><a class="dropdown-item" href="#">Educación tecnológica en tiempos de COVID-19 </a></li>
+         <li><a class="dropdown-item" href="#">Tele asistencia en la Parroquia de San Ignacio Loyola</a></li>
+         <li><a class="dropdown-item" href="#">Formación de cuidadores de casa de PAM</a></li>
+         <li><a class="dropdown-item" href="#">Radio Taiso Mexicana</a></li>
+         <li><a class="dropdown-item" href="#">Proyecto App TUVCH-Salud</a></li>
+         <li><a class="dropdown-item" href="#">Elaboración de un programa de detección oportuna de la mal nutrición en residentes</a></li>
+         <li><a class="dropdown-item" href="#">Diagnóstico de salud sobre enfermedades crónicas no transmisibles</a></li>
+         <li><a class="dropdown-item" href="#">Estrés académico en la comunidad del TUVCH</a></li>
+         <li><a class="dropdown-item" href="#">Producción de gel antibacterial para las comunidades</a></li>
+         <li><a class="dropdown-item" href="#">Identidad del Técnico Superior Universitario</a></li>
+         <li><a class="dropdown-item" href="#">Incubadora de empresas resilientes del TUVCH</a></li>
+         <li><a class="dropdown-item" href="#">Propuesta de cooperativa de plataforma de FreeLancer</a></li>
+         <li><a class="dropdown-item" href="#">Creando solidaridad y sentido de comunidad a través de la radio virtual</a></li>
+         <li><a class="dropdown-item" href="#">Huerto Urbano Resiliente </a></li>
+         <li><a class="dropdown-item" href="#">Creación del Observatorio de DH </a></li>
+         <li><a class="dropdown-item" href="#">Radio TUVCH- Ibero 90.9</a></li>
+         <li><a class="dropdown-item" href="#">Mejora en los procesos de enseñanza-aprendizaje en docentes IEMS</a></li>
+         <li><a class="dropdown-item" href="#">Acercamiento a la EAD en Hueyapan, Mor y Tepecoculco, Edomex</a></li>
+         <li><a class="dropdown-item" href="#">Plataforma de gestión para evaluación docente</a></li>
+         <li><a class="dropdown-item" href="#">Sistema informático de seguimiento a egresados</a></li>
+         <li><a class="dropdown-item" href="#">Diseño de una web app para integración de proyectos internos del TUVCH </a></li>
+         <li><a class="dropdown-item" href="#">Diseñar el aula virtual de una asignatura práctica</a></li>
+         <li><a class="dropdown-item" href="#">Jornada Universitaria SUJ-AUSJAL</a></li>
+         <li><a class="dropdown-item" href="#">Red Solidaria De La Comunidad Académica TUVCH </a></li>
+         <li><a class="dropdown-item" href="#">Prevención y Atención a la Violencia Intrafamiliar y de Género</a></li>     
+         <li><a class="dropdown-item" href="#">Tutorías Pares</a></li>
+         <li><a class="dropdown-item" href="#">Reconocimiento del sí mismo </a></li> 
+         <li><a class="dropdown-item" href="#">Promoción de la salud emocional en la comunidad estudiantil del TUVCH </a></li>
+        
+      </ul>
+  </div>
+</div>
+          
+        </p>
+
+  <p>
+    
+  </p>
+ <div class="col-10 offset-1 d-grid gap-2">
+  <button type="submit" class="btn btn-primary"><i class="fas fa-sign-in-alt"></i>  Ingresar </button> 
+   </div>
+   <div class="col-12 forgot mt-2">
+        <a href="#"> Recordar Contraseña </a>
+        
+      </div>
+
+<p>
+  
+</p>
+      
+
+</div>
+      
+ 
+</form>
+      
+ </div>
+  </div>
+
+</div>
+
+
+  </body>
+
+
+				</div>
+			</main>
+		</section>
+	</div>
+
+<script type="text/javascript" src="js/bootstrap.min.js"></script>
+<script type="text/javascript" src="js/jquery-3.6.0.min.js"></script>
+
+    <div class="container-fluid bg-dark text-white text-center p-3">
+      <p class="small">&copy; Todos los derechos reservados   |  Integración de proyectos internos institucionales   |   2021  </p>
+
+    </div>
+</body>
+</html>
